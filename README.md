@@ -2,7 +2,7 @@
 
 Projet fil rouge de la formation « IA & Claude Code Intensif ».
 
-## Démarrage
+# Démarrage
 
 Prérequis : Node.js 20+.
 
